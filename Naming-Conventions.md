@@ -36,12 +36,12 @@ This document outlines the naming conventions used in the Cypress-Boilerplate pr
 
 - **Fixtures:**
   - Located in `cypress/fixtures/`
-  - Naming convention: `[data-type]-data.json` (e.g., `checkout-data.json`, `customers-data.json`)
+  - Naming convention: `[data-type]-data.json` (e.g., `checkout-data.json`, `customer-data.json`)
 
 - **Support Files:**
   - Located in `cypress/support/`
   - Subfolders organized by functionality (e.g., `api-helper`, `cy-commands`)
-  - Naming convention for files: `[feature]-[description].ts` (e.g., `oms-transition-commands.ts`, `cart-commands.ts`)
+  - Naming convention for files: `[feature]-[description].ts` (e.g., `oms-transition-commands.ts`, `carts-commands.ts`)
 
 ### Page Objects
 
@@ -65,11 +65,11 @@ This document outlines the naming conventions used in the Cypress-Boilerplate pr
 
 - **Glue Endpoints Files:**
   - Located in `cypress/support/glue-endpoints/`
-  - Naming convention: `[endpoint-name].ts` (e.g., `access-token.ts`, `carts-items.ts`, `checkout.ts`)
+  - Naming convention: `[endpoint-name].ts` (e.g., `access-tokens.ts`, `carts-items.ts`, `checkout.ts`)
 
 - **Glue Endpoints Response Schemas:**
   - Located in `cypress/support/glue-endpoints/`
-  - Naming convention: `[endpoint-name]-response.ts` (e.g., `access-token-response.ts`)
+  - Naming convention: `[endpoint-name]-response.ts` (e.g., `access-tokens-response.ts`)
 
 
 ## Code Naming
