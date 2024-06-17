@@ -67,6 +67,10 @@ This document outlines the naming conventions used in the Cypress-Boilerplate pr
   - Located in `cypress/support/glue-endpoints/`
   - Naming convention: `[endpoint-name].ts` (e.g., `access-token.ts`, `carts-items.ts`, `checkout.ts`)
 
+- **Glue Endpoints Response Schemas:**
+  - Located in `cypress/support/glue-endpoints/`
+  - Naming convention: `[endpoint-name]-response.ts` (e.g., `access-token-response.ts`)
+
 
 ## Code Naming
 
