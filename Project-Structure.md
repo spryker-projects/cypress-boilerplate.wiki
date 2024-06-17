@@ -15,89 +15,93 @@ cypress-boilerplate/
 ├── cypress
 │   ├── e2e
 │   │   ├── backoffice
-│   │   │   └── process-order.cy.ts
+│   │   │   ├── backoffice-order-handling.cy.ts
+│   │   │   └── backoffice-process-order.cy.ts
 │   │   ├── glue
-│   │   │   ├── access-token.cy.ts
-│   │   │   └── checkout.cy.ts
+│   │   │   ├── glue-access-token.cy.ts
+│   │   │   └── glue-checkout.cy.ts
 │   │   ├── merchant-portal
-│   │   │   └── process-merchant-order.cy.ts
+│   │   │   └── merchant-portal-process-merchant-order.cy.ts
 │   │   └── storefront
-│   │       └── checkout.cy.ts
+│   │       └── storefront-checkout.cy.ts
 │   ├── fixtures
 │   │   ├── checkout-data.json
-│   │   ├── customer-credentials.json
+│   │   ├── customer-data.json
 │   │   ├── product-data.json
-│   │   └── user-credentials.json
+│   │   └── user-data.json
 │   └── support
 │       ├── api-helper
 │       │   ├── api-helper.ts
 │       │   └── general-responses
-│       │       └── error.response.ts
+│       │       └── error-response.ts
 │       ├── cy-commands
 │       │   ├── backoffice
 │       │   │   └── oms-transition-commands.ts
 │       │   ├── glue
-│       │   │   ├── addresses.ts
-│       │   │   ├── carts.ts
-│       │   │   └── checkout.ts
+│       │   │   ├── addresses-commands.ts
+│       │   │   ├── carts-commands.ts
+│       │   │   └── checkout-commands.ts
 │       │   └── storefront
 │       │       ├── cart-commands.ts
 │       │       └── utility-commands.ts
 │       ├── e2e.ts
 │       ├── glue-endpoints
 │       │   ├── authentication
-│       │   │   ├── access-token.response.ts
-│       │   │   └── access-token.ts
+│       │   │   ├── access-tokens-response.ts
+│       │   │   └── access-tokens.ts
 │       │   ├── cart
-│       │   │   ├── carts.ts
-│       │   │   └── items.ts
+│       │   │   ├── carts-items.ts
+│       │   │   └── carts.ts
 │       │   ├── checkout
 │       │   │   └── checkout.ts
 │       │   └── glue-request.ts
 │       ├── index.d.ts
-│       └── page-objects
-│           ├── abstract-page.ts
-│           ├── backoffice
-│           │   ├── login
-│           │   │   └── login-page.ts
-│           │   └── order-management
-│           │       ├── order-details-page.ts
-│           │       └── order-list-page.ts
-│           ├── merchant-portal
-│           │   ├── login
-│           │   │   └── login-page.ts
-│           │   └── order-management
-│           │       ├── order-details-page.ts
-│           │       └── order-list-page.ts
-│           └── storefront
-│               ├── cart
-│               │   ├── cart-flyout.ts
-│               │   ├── cart-page.ts
-│               │   └── create-cart-page.ts
-│               ├── checkout
-│               │   ├── checkout-address-page.ts
-│               │   ├── checkout-payment-page.ts
-│               │   ├── checkout-shipping-page.ts
-│               │   ├── checkout-success-page.ts
-│               │   └── checkout-summary-page.ts
-│               ├── login
-│               │   └── login-page.ts
-│               ├── product
-│               │   └── product-details-page.ts
-│               └── search
-│                   ├── search-page.ts
-│                   ├── search-results-page.ts
-│                   └── search-suggestions-flyout.ts
+│       ├── page-objects
+│       │   ├── abstract-page.ts
+│       │   ├── backoffice
+│       │   │   ├── login
+│       │   │   │   └── backoffice-login-page.ts
+│       │   │   └── order-management
+│       │   │       ├── backoffice-order-details-page.ts
+│       │   │       └── backoffice-order-list-page.ts
+│       │   ├── merchant-portal
+│       │   │   ├── login
+│       │   │   │   └── merchant-portal-login-page.ts
+│       │   │   └── order-management
+│       │   │       ├── merchant-portal-order-details-page.ts
+│       │   │       └── merchant-portal-order-list-page.ts
+│       │   └── storefront
+│       │       ├── cart
+│       │       │   ├── storefront-cart-flyout.ts
+│       │       │   ├── storefront-cart-page.ts
+│       │       │   └── storefront-create-cart-page.ts
+│       │       ├── checkout
+│       │       │   ├── storefront-checkout-address-page.ts
+│       │       │   ├── storefront-checkout-payment-page.ts
+│       │       │   ├── storefront-checkout-shipping-page.ts
+│       │       │   ├── storefront-checkout-success-page.ts
+│       │       │   └── storefront-checkout-summary-page.ts
+│       │       ├── login
+│       │       │   └── storefront-login-page.ts
+│       │       ├── product
+│       │       │   └── storefront-product-details-page.ts
+│       │       └── search
+│       │           ├── storefront-search-page.ts
+│       │           ├── storefront-search-results-page.ts
+│       │           └── storefront-search-suggestions-flyout.ts
+│       └── scenarios
+│           └── glue
+│               └── checkout.ts
 ├── .env.dist
 ├── .eslintignore
 ├── .eslintrc
 ├── .gitignore
 ├── .prettierignore
 ├── .prettierrc.json
-├── LICENSE
-├── README.md
 ├── cypress.config.ts
+├── LICENSE
 ├── package.json
+├── README.md
 └── tsconfig.json
 ```
 
@@ -135,80 +139,84 @@ Contains GitHub-specific files and workflows.
 Contains Cypress-specific files and directories.
 - **e2e**: End-to-end test files.
   - **backoffice**: Test files for back office processes.
-    - **process-order.cy.ts**: Test for processing orders. Example of CLI commands.
+    - **backoffice-order-handling.cy.ts**: Test for back office order handling.
+    - **backoffice-process-order.cy.ts**: Test for back office order processing with an example of CLI commands.
   - **glue**: Test files for glue components.
-    - **access-token.cy.ts**: Test for access tokens. Validates API response vs schema.
-    - **checkout.cy.ts**: Test for checkout process.
+    - **glue-access-token.cy.ts**: Test for access tokens with API response validation vs schema.
+    - **glue-checkout.cy.ts**: Test for checkout process.
   - **merchant-portal**: Test files for merchant portal.
-    - **process-merchant-order.cy.ts**: Test for processing merchant orders in the Merchant Portal.
+    - **merchant-portal-process-merchant-order.cy.ts**: Test for merchant order processing within Merchant Portal with an example of order item state handling.
   - **storefront**: Test files for storefront.
-    - **checkout.cy.ts**: Test for checkout process.
+    - **storefront-checkout.cy.ts**: Test for storefront checkout process.
 
 ### fixtures Directory
 Contains test data files.
 - **checkout-data.json**: Test data for checkout.
-- **customer-credentials.json**: Test data for customer credentials.
+- **customer-data.json**: Test data for customers.
 - **product-data.json**: Test data for products.
-- **user-credentials.json**: Test data for back office user credentials.
+- **user-data.json**: Test data for back office users.
 
 ### support Directory
 Contains support files for Cypress tests.
 - **api-helper**: Helper files for API interactions.
-  - **api-helper.ts**: General API helper functions.
+  - **api-helper.ts**: API response schema validator, based on [Ajv validator](https://ajv.js.org/)
   - **general-responses**: Common API responses.
-    - **error.response.ts**: Error response schema.
+    - **error-response.ts**: Glue rrror response schema.
 - **cy-commands**: Custom Cypress commands.
   - **backoffice**: Custom commands for back office.
-    - **oms-transition-commands.ts**: OMS transition commands. Example of CLI commands.
+    - **oms-transition-commands.ts**: OMS transition commands.
   - **glue**: Custom commands for glue components.
-    - **addresses.ts**: Address-related commands.
-    - **carts.ts**: Cart-related commands.
-    - **checkout.ts**: Checkout-related commands.
+    - **addresses-commands.ts**: Addresses commands.
+    - **carts-commands.ts**: Carts commands.
+    - **checkout-commands.ts**: Checkout commands.
   - **storefront**: Custom commands for storefront.
-    - **cart-commands.ts**: Cart-related commands.
+    - **cart-commands.ts**: Cart commands.
     - **utility-commands.ts**: Utility commands.
 - **e2e.ts**: End-to-end test setup.
 - **glue-endpoints**: Endpoints for glue components.
-  - **authentication**: Authentication-related endpoints.
-    - **access-token.response.ts**: Access token response schema.
-    - **access-token.ts**: Access token requests.
-  - **cart**: Cart-related endpoints.
-    - **carts.ts**: Cart requests.
-    - **items.ts**: Cart items requests.
-  - **checkout**: Checkout-related endpoints.
-    - **checkout.ts**: Checkout requests.
-  - **glue-request.ts**: General glue requests.
+  - **authentication**: Authentication endpoints.
+    - **access-tokens-response.ts**: Access tokens response schema.
+    - **access-tokens.ts**: Access tokens requests.
+  - **cart**: Cart endpoints.
+    - **carts-items.ts**: Carts items endpoint requests.
+    - **carts.ts**: Carts endpoint requests.
+  - **checkout**: Checkout endpoints.
+    - **checkout.ts**: Checkout endpoint requests.
+  - **glue-request.ts**: Abstract class/page object model for Glue endpoint/classes.
 - **index.d.ts**: TypeScript declaration files.
 - **page-objects**: Page object models for application sections.
-  - **abstract-page.ts**: Abstract page object.
+  - **abstract-page.ts**: Abstract class/page object model for UI pages/classes.
   - **backoffice**: Page objects for back office.
-    - **login**: Page objects for login functionality.
-      - **login-page.ts**: Login page object.
-    - **order-management**: Page objects for order management.
-      - **order-details-page.ts**: Order details page object.
-      - **order-list-page.ts**: Order list page object.
+    - **login**: Login page objects.
+      - **backoffice-login-page.ts**: Back office login page object.
+    - **order-management**: Order management page objects.
+      - **backoffice-order-details-page.ts**: Back office order details page object.
+      - **backoffice-order-list-page.ts**: Back office order list page object.
   - **merchant-portal**: Page objects for merchant portal.
-    - **login**: Page objects for login functionality.
-      - **login-page.ts**: Login page object.
-    - **order-management**: Page objects for order management.
-      - **order-details-page.ts**: Order details page object.
-      - **order-list-page.ts**: Order list page object.
+    - **login**: Login page objects.
+      - **merchant-portal-login-page.ts**: Merchant portal login page object.
+    - **order-management**: Order management page objects.
+      - **merchant-portal-order-details-page.ts**: Merchant portal order details page object.
+      - **merchant-portal-order-list-page.ts**: Merchant portal order list page object.
   - **storefront**: Page objects for storefront.
-    - **cart**: Page objects for cart functionality.
-      - **cart-flyout.ts**: Cart flyout page object.
-      - **cart-page.ts**: Cart page object.
-      - **create-cart-page.ts**: Create cart page object.
-    - **checkout**: Page objects for checkout functionality.
-      - **checkout-address-page.ts**: Checkout address page object.
-      - **checkout-payment-page.ts**: Checkout payment page object.
-      - **checkout-shipping-page.ts**: Checkout shipping page object.
-      - **checkout-success-page.ts**: Checkout success page object.
-      - **checkout-summary-page.ts**: Checkout summary page object.
-    - **login**: Page objects for login functionality.
-      - **login-page.ts**: Login page object.
-    - **product**: Page objects for product functionality.
-      - **product-details-page.ts**: Product details page object.
-    - **search**: Page objects for search functionality.
-      - **search-page.ts**: Search page object.
-      - **search-results-page.ts**: Search results page object.
-      - **search-suggestions-flyout.ts**: Search suggestions flyout page object.
+    - **cart**: Cart page objects.
+      - **storefront-cart-flyout.ts**: Storefront cart flyout page object.
+      - **storefront-cart-page.ts**: Storefront cart page object.
+      - **storefront-create-cart-page.ts**: Storefront create cart page object.
+    - **checkout**: Checkout page objects.
+      - **storefront-checkout-address-page.ts**: Storefront checkout address page object.
+      - **storefront-checkout-payment-page.ts**: Storefront checkout payment page object.
+      - **storefront-checkout-shipping-page.ts**: Storefront checkout shipping page object.
+      - **storefront-checkout-success-page.ts**: Storefront checkout success page object.
+      - **storefront-checkout-summary-page.ts**: Storefront checkout summary page object.
+    - **login**: Login page objects.
+      - **storefront-login-page.ts**: Storefront login page object.
+    - **product**: Product page objects.
+      - **storefront-product-details-page.ts**: Storefront product details page object.
+    - **search**: Search page objects.
+      - **storefront-search-page.ts**: Storefront search page object.
+      - **storefront-search-results-page.ts**: Storefront search results page object.
+      - **storefront-search-suggestions-flyout.ts**: Storefront search suggestions flyout page object.
+- **scenarios**: Scenario files for glue components. Alternative for Cypress commands.
+  - **glue**: Glue scenarios.
+    - **checkout.ts**: Checkout scenario.
