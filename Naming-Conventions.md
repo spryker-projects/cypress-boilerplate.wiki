@@ -55,6 +55,19 @@ This document outlines the naming conventions used in the Cypress-Boilerplate pr
   - Located in `cypress/support/`
   - Naming convention: `[description].ts` (e.g., `api-helper.ts`, `index.d.ts`)
 
+### Cypress Commands
+
+- **Cypress Commands Files:**
+  - Located in `cypress/support/cy-commands/`
+  - Naming convention: `[feature]-commands.ts` (e.g., `cart-commands.ts`, `utility-commands.ts`)
+
+### Glue Endpoints
+
+- **Glue Endpoints Files:**
+  - Located in `cypress/support/glue-endpoints/`
+  - Naming convention: `[endpoint-name].ts` (e.g., `access-token.ts`, `carts-items.ts`, `checkout.ts`)
+
+
 ## Code Naming
 
 ### Variables
