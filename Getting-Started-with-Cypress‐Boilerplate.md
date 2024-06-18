@@ -1,5 +1,3 @@
-# Getting Started with Cypress-Boilerplate
-
 ## Overview
 
 This guide will help you get started with Cypress-Boilerplate by walking you through the process of cloning the repository, installing dependencies, and running tests against the Spryker Marketplace B2B demo shop. After confirming the functionality of the tests, you can then integrate Cypress-Boilerplate into your custom project.
