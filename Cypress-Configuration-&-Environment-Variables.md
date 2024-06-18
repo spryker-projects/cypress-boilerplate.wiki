@@ -145,6 +145,8 @@ This part loads environment variables from files and explains the hierarchy.
 * **Environment-specific file**: Loaded if it exists. Variables here will be used unless they are also defined in the global `.env` file.
 * * Example: `.envs/.env.staging` if the `environment` is set to `staging`.
 
+Check `.env.dist` file for more instructions on environment variables.
+
 #### 2. Example:
 If the variable `GLUE_URL` is defined in both `.env` and `.env.staging`, the value from `.env` will always be used, regardless of the environment.
 
