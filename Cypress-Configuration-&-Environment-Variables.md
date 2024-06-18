@@ -1,5 +1,3 @@
-# Cypress Configuration & Environment Variables
-
 ## Overview
 
 This page provides a detailed explanation of the `cypress.config.ts` file used in the Cypress-Boilerplate project. The `cypress.config.ts` file is the main configuration file for Cypress, defining various settings and behaviors for running Cypress tests.
