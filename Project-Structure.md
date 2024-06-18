@@ -1,5 +1,3 @@
-# Cypress Boilerplate Project Structure
-
 ```
 cypress-boilerplate/
 ├── .envs
