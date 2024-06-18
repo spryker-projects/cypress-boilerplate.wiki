@@ -1,5 +1,3 @@
-# Cypress-Mochawesome-Reporter
-
 ## Overview
 
 `cypress-mochawesome-reporter` is a reporter plugin for Cypress that generates detailed and visually appealing HTML reports. It provides comprehensive insights into the test results, including screenshots and stack traces, making it easier to identify and troubleshoot test failures.
