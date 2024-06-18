@@ -1,6 +1,6 @@
-# Naming Conventions
+## Overview
 
-This document outlines the naming conventions used in the Cypress-Boilerplate project. Consistent naming conventions are essential for maintaining a clean and readable codebase.
+This page outlines the naming conventions used in the Cypress-Boilerplate project. Consistent naming conventions are essential for maintaining a clean and readable codebase.
 
 ## General Rules
 
