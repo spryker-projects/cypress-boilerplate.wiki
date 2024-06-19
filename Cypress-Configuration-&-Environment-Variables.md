@@ -143,7 +143,7 @@ This part loads environment variables from files and explains the hierarchy.
 
 * **Global `.env` file**: Always takes precedence and overrides any variables defined in other environment-specific files.
 * **Environment-specific file**: Loaded if it exists. Variables here will be used unless they are also defined in the global `.env` file.
-* * Example: `.envs/.env.staging` if the `environment` is set to `staging`.
+    * Example: `.envs/.env.staging` if the `environment` is set to `staging`.
 
 Check `.env.dist` file for more instructions on environment variables.
 
@@ -159,7 +159,7 @@ This part sets the base URL for the tests based on the loaded environment variab
     },
 ```
 * Base URL: `baseUrl` is set to the value of GLUE_URL from the environment variables.
-* * Usage: The base URL is used for all API requests and is **required** if you are testing APIs.
+    * Usage: The base URL is used for all API requests and is **required** if you are testing APIs.
 
 ### Retries Configuration
 This section defines the retry attempts for test runs.
