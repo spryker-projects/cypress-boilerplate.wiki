@@ -100,8 +100,8 @@ Review and update the test data in the `fixtures` directory to match your custom
 If the UI elements or locators or API endpoints in your custom project differ from those in the Spryker Marketplace B2B demo shop, update the page object models, and/or API endpoints in Cypress-Boilerplate to match your project.
 
 * Locate the relevant
-* * page object files in the `cypress/support/page-objects` directory.
-* * API endpoint files in the `cypress/support/glue-endpoints` directory.
+    * page object files in the `cypress/support/page-objects` directory.
+    * API endpoint files in the `cypress/support/glue-endpoints` directory.
 * Update the locators to match the elements in your custom project.
 * Update the API endpoints to match your custom project.
 
