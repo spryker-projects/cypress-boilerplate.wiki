@@ -59,8 +59,9 @@ Review and update the test data in the `fixtures` directory to match your custom
 * Locate the relevant fixture files in the `cypress/fixtures` directory.
 * Update the test data to match the data in your custom project.
 
-```bash
+```typescript
 // Example: Updating test data in a fixture file
+
 {
   "username": "custom_username",
   "password": "custom_password"
@@ -104,7 +105,7 @@ If the UI elements or locators or API endpoints in your custom project differ fr
 * Update the locators to match the elements in your custom project.
 * Update the API endpoints to match your custom project.
 
-```bash
+```typescript
 // Example: Updating a locator in a page object file
 
 const loginForm = 'form[name="loginForm"]'
@@ -115,7 +116,7 @@ export class LoginPage extends AbstractPage {
   }
 }
 ```
-```bash
+```typescript
 // Example: Updating API endpoint
 
 export class AccessTokens extends GlueRequest {
