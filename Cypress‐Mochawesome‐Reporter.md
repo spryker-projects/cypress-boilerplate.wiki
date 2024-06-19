@@ -26,7 +26,7 @@ npm install cypress-mochawesome-reporter --save-dev
 
 To enable the reporter, update the Cypress configuration in `cypress.config.ts`:
 
-```bash
+```typescript
 const { defineConfig } = require('cypress')
 
 export default defineConfig({
@@ -99,7 +99,7 @@ Here is an example of how the `cypress-mochawesome-reporter` is configured in th
 
 **`cypress.config.ts`**:
 
-```bash
+```typescript
 import { defineConfig } from 'cypress'
 
 export default defineConfig({
