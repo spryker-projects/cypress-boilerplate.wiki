@@ -1,0 +1,1 @@
+cy commands vs ‘scenarios’
