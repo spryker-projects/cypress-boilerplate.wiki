@@ -8,7 +8,7 @@ This page provides a detailed explanation of the difference and usage of the Cyp
 ## Usage difference
 
 You can find examples of how to use them in Cypress-Boilerplate project:
-* Cypress commands in `cypress/e2e/backoffice/backoffice-process-order.cy.ts` test
+* **Cypress commands** in `cypress/e2e/backoffice/backoffice-process-order.cy.ts` test
 ```
 cy.placeOrderViaGlue(
       customerCredentials.email,
@@ -24,7 +24,7 @@ cy.placeOrderViaGlue(
     })
 ```
 
-* Cypress scenarios in `cypress/e2e/backoffice/backoffice-order-handling.cy.ts` test
+* **Cypress scenarios** in `cypress/e2e/backoffice/backoffice-order-handling.cy.ts` test
 ```
 // placing an order for processing
     checkoutScenario
