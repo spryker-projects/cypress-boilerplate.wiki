@@ -92,11 +92,11 @@ By using Cypress Scenarios as separate files, we achieve a well-structured, main
 | Maintainability | Easy - Update in one place | Moderate - Organized by functionality |
 | Setup Complexity | Simple to set up individual commands | Requires organizing tests into logical files |
 | Execution Speed | Fast - Reuses code efficiently | Moderate - Can be run in parallel |
-| Test Granularity | Low - Focus on specific actions | Cell 3.3 |
-| Best Use Case | Repeated actions (e.g., login, form submission) | Cell 4.3 |
-| Team Collaboration | Enhances consistency in common tasks | Cell 3.3 |
-| Debugging | Easier to pinpoint issues in individual actions | Cell 4.3 |
-| Example | cy.login('testuser', 'password123'); | Cell 3.3 |> > 
+| Test Granularity | Low - Focus on specific actions | High - Focus on complete user journeys |
+| Best Use Case | Repeated actions (e.g., login, form submission) | Complete user scenarios (e.g., registration flow, profile update) |
+| Team Collaboration | Enhances consistency in common tasks | Enhances modular testing and collaboration |
+| Debugging | Easier to pinpoint issues in individual actions | Easier to debug high-level functionality issues |
+| Example | cy.login('testuser', 'password123'); | Login Scenario: Validate login functionality |> > 
 
 ## Conclusion
 
