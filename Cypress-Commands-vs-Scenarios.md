@@ -23,6 +23,8 @@ _Example:_ Separate files for login, registration, profile management, and other
 Use of reusable commands and functions to streamline the testing process.
 _Example:_ Creating custom methods for common actions like logging in or adding items to a cart.
 
+So Scenarios are used the same as different page object methods combining them in separate user cases. More details are in the next section.
+
 ## Usage difference
 You can find examples of how to use them in Cypress-Boilerplate project:
 * **Cypress commands** in `cypress/e2e/backoffice/backoffice-process-order.cy.ts` test
@@ -82,12 +84,19 @@ By using Cypress Scenarios as separate files, we achieve a well-structured, main
 
 
 ## Pros and Cons of Cypress Commands vs Scenarios
-| Header 1 | Header 2 | Header 3 | Header 4 |
-|----------|----------|----------|----------|
-| Cell 1.1 | Cell 1.2 | Cell 1.3 | Cell 1.4 |
-| Cell 2.1 | Cell 2.2 | Cell 2.3 | Cell 2.4 |
-| Cell 3.1 | Cell 3.2 | Cell 3.3 | Cell 3.4 |
-| Cell 4.1 | Cell 4.2 | Cell 4.3 | Cell 4.4 |> > 
+| Feature | Cypress Commands | Cypress Scenarios |
+|----------|----------|----------|
+| Purpose | Encapsulate reusable actions | Structure end-to-end test cases |
+| Reusability | High - Used across multiple tests | Moderate - Tests are specific to scenarios |
+| Readability | Improves by abstracting complex actions | Provides clear, high-level user workflows |
+| Maintainability | Easy - Update in one place | Moderate - Organized by functionality |
+| Setup Complexity | Simple to set up individual commands | Requires organizing tests into logical files |
+| Execution Speed | Fast - Reuses code efficiently | Moderate - Can be run in parallel |
+| Test Granularity | Low - Focus on specific actions | Cell 3.3 |
+| Best Use Case | Repeated actions (e.g., login, form submission) | Cell 4.3 |
+| Team Collaboration | Enhances consistency in common tasks | Cell 3.3 |
+| Debugging | Easier to pinpoint issues in individual actions | Cell 4.3 |
+| Example | cy.login('testuser', 'password123'); | Cell 3.3 |> > 
 
 ## Conclusion
 
