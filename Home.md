@@ -1,4 +1,3 @@
-# Cypress Boilerplate Wiki
 
 Welcome to the Cypress Boilerplate wiki! This documentation provides a comprehensive guide to setting up and using the Cypress framework for end-to-end testing in your projects.
 
