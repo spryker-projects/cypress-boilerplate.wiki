@@ -7,7 +7,7 @@ To be able to easily maintain and enhance tests as your project develops it is b
 1. Copy the complete `cypress-boilerplace` directory 
 2. Paste it inside `tests` folder inside your demoshop directory. E.g. you should now have the following directory, if you use B2B Marketplace demoshop: `spryker-b2b-marketplace/tests/cypress-boilerplate`.
 3. Inside `spryker-b2b-marketplace/tests/cypress-boilerplate` directory remove `.github` folder.
-4. In the `package.json in the root directory (`spryker-b2b-marketplace/package.json`) add another workspace that leads to the boilerplate workspace - `tests/cypress-boilerplate`. E.g.
+4. In the `package.json` in the root directory (`spryker-b2b-marketplace/package.json`) add another workspace that leads to the boilerplate workspace - `tests/cypress-boilerplate`. E.g.
 
 ```typescript
 "workspaces": [
@@ -16,7 +16,7 @@ To be able to easily maintain and enhance tests as your project develops it is b
     "tests/cypress-boilerplate"
 ],
 ```
-4. Install the dependencies and setup the workspaces by running `yarn install' from the root project directory.
+4. Install the dependencies and setup the workspaces by running `yarn install` from the root project directory.
 
 ## Running integrated tests and using Yarn
 
