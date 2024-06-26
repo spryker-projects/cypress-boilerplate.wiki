@@ -42,6 +42,7 @@ cy.placeOrderViaGlue(
       orderReference = response
     })
 ```
+Cypress documentation: https://docs.cypress.io/api/cypress-api/custom-commands
 
 * **Scenarios** in `cypress/e2e/backoffice/backoffice-order-handling.cy.ts` test
 ```
@@ -96,10 +97,7 @@ By using Cypress Scenarios as separate files, we achieve a well-structured, main
 | Best Use Case | Repeated actions (e.g., login, form submission) | Complete user scenarios (e.g., registration flow, profile update) |
 | Team Collaboration | Enhances consistency in common tasks | Enhances modular testing and collaboration |
 | Debugging | Easier to pinpoint issues in individual actions | Easier to debug high-level functionality issues |
-| Example | cy.login('testuser', 'password123'); | Login Scenario: Validate login functionality |> > 
+| Example | `cy.login('testUser', 'password123');` | `loginScenario.login('testUser', 'password123');` |> > 
 
 ## Conclusion
-
-
-## Useful data:
-https://docs.cypress.io/api/cypress-api/custom-commands
+So, after you learn the difference between Cypress Commands and Scenarios you can decide for yourself which approach will be more convenient for your project. The main technical difference is that Scenarios must be imported separately into your test files, while commands are called directly from Cypress.
