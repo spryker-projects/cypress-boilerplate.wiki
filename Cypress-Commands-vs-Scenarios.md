@@ -100,4 +100,4 @@ By using Cypress Scenarios as separate files, we achieve a well-structured, main
 | Example | `cy.login('testUser', 'password123');` | `loginScenario.login('testUser', 'password123');` |> > 
 
 ## Conclusion
-So, after you get the difference between Cypress Commands and Scenarios you can decide for yourself which approach will be more convenient for your project. The main technical difference is that Scenarios must be imported separately into your test files, while commands are called directly from Cypress.
+So, after you get the difference between Cypress Commands and Scenarios you can decide for yourself which approach will be more convenient for your project. The main technical difference is that Scenarios must be imported separately into your test files, while commands are called directly from Cypress. Also, don't forget that Cypress Commands and Scenarios just combine other page object methods for easier usage.
