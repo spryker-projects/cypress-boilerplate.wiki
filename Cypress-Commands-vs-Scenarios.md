@@ -211,6 +211,7 @@ context('Order management', () => {
 | **Best Use Case** | Repeated actions (e.g., login, form submission) | Full user flows (e.g., registration, checkout) |
 | **Team Collaboration** | Enhances consistency in common tasks | Enhances modular testing and collaboration |
 | **Debugging** | Easier to pinpoint issues in actions | Easier to debug user workflows |
+| **Developer Experience** | Moderate - harder to trace and manage since they are globally available and can lack context | High - more intuitive and native for developers, as they allow navigating to scenario definitions directly for better context and understanding |
 
 
 ## Conclusion
