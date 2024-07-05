@@ -2,8 +2,8 @@
 
 This page explains how to integrate Cypress tests into a CI pipeline. It covers two scenarios: 
 1. Cypress tests as a standalone repository.
-2. Cypress tests as part of the project code (recommended).
-3. Verifying Cypress tests code quality (recommended).
+2. Cypress tests as part of the project code.
+3. Verifying Cypress tests code quality.
 
 ## Case 1: Cypress Tests as a Standalone Repository
 
