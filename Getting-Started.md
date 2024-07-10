@@ -9,12 +9,12 @@ Before you begin, ensure you have the following installed on your machine:
 - [npm](https://www.npmjs.com/)
 - [Git](https://git-scm.com/)
 
-## Step 1: Clone Cypress-Boilerplate Repository
+## Step 1: Fork and Clone Cypress-Boilerplate Repository
 
-First, clone the Cypress-Boilerplate repository to your local machine.
+First, fork the Cypress-Boilerplate repository to your GitHub account. Then clone the forked repository to your local machine.
 
 ```bash
-git clone https://github.com/spryker-projects/cypress-boilerplate.git
+git clone https://github.com/your-username/cypress-boilerplate.git
 cd cypress-boilerplate
 ```
 
