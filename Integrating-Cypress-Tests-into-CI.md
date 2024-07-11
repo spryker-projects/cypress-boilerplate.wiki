@@ -60,7 +60,6 @@ jobs:
 
       - name: Run Tests
         id: run_tests
-        continue-on-error: true
         run: |
           cd cypress && npx cypress run
 
