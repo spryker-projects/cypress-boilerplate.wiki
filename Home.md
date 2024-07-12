@@ -35,6 +35,6 @@ A comparison between using Cypress commands and writing test scenarios, with exa
 
 ## Getting Help
 
-If you encounter any issues or have questions, please refer to the [Getting Started](Getting-Started) section or open an issue on our [GitHub repository](https://github.com/spryker-projects/cypress-boilerplate).
+If you encounter any issues or have questions, please refer to the [Getting Started](Getting-Started) section.
 
 We hope this documentation helps you effectively use the Cypress-Boilerplate project. Happy testing!
