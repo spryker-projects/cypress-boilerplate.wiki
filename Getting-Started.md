@@ -14,7 +14,7 @@ Before you begin, ensure you have the following installed on your machine:
 First, fork the Cypress-Boilerplate repository to your GitHub account. Then clone the forked repository to your local machine.
 
 ```bash
-git clone https://github.com/your-username/cypress-boilerplate.git
+git clone https://github.com/your-username/cypress-boilerplate.git cypress-boilerplate
 cd cypress-boilerplate
 ```
 
