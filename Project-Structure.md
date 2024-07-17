@@ -13,7 +13,7 @@ cypress-boilerplate/
 ├── cypress
 │   ├── e2e
 │   │   ├── backoffice
-│   │   │   ├── backoffice-order-handling.cy.ts
+│   │   │   ├── backoffice-process-order-scenario.cy.ts
 │   │   │   └── backoffice-process-order.cy.ts
 │   │   ├── glue
 │   │   │   ├── glue-access-token.cy.ts
@@ -88,17 +88,26 @@ cypress-boilerplate/
 │       │           ├── storefront-search-results-page.ts
 │       │           └── storefront-search-suggestions-flyout.ts
 │       └── scenarios
-│           └── glue
-│               └── checkout.ts
+│           ├── backoffice
+│           │   └── oms-transition-scenarios.ts
+│           ├── glue
+│           │   ├── glue-addresses-scenarios.ts
+│           │   ├── glue-carts-scenarios.ts
+│           │   └── glue-checkout-scenarios.ts
+│           └── storefront
+│               └── storefront-cart-scenarios.ts
 ├── .env.dist
 ├── .eslintignore
 ├── .eslintrc
 ├── .gitignore
 ├── .prettierignore
 ├── .prettierrc.json
+├── composer.json
 ├── cypress.config.ts
-├── LICENSE
+├── package-lock.json
 ├── package.json
+├── Dockerfile
+├── LICENSE
 ├── README.md
 └── tsconfig.json
 ```
@@ -113,10 +122,13 @@ Contains the main configuration files and project information.
 - **.gitignore**: Git ignore file.
 - **.prettierignore**: Prettier ignore file.
 - **.prettierrc.json**: Prettier configuration file.
+- **composer.json**: Dependencies for PHP components.
+- **cypress.config.ts**: Cypress configuration file.
+- **Dockerfile**: Configuration file for building Docker images.
 - **LICENSE**: License information.
 - **README.md**: Project overview and instructions.
-- **cypress.config.ts**: Cypress configuration file.
 - **package.json**: Project dependencies and scripts.
+- **package-lock.json**: Lock file for npm dependencies.
 - **tsconfig.json**: TypeScript configuration file.
 
 ### .envs Directory
@@ -137,7 +149,7 @@ Contains GitHub-specific files and workflows.
 Contains Cypress-specific files and directories.
 - **e2e**: End-to-end test files.
   - **backoffice**: Test files for back office processes.
-    - **backoffice-order-handling.cy.ts**: Test for back office order handling.
+    - **backoffice-process-order-scenario.cy.ts**: Scenario-based test for back office order processing with an example of CLI scenarios.
     - **backoffice-process-order.cy.ts**: Test for back office order processing with an example of CLI commands.
   - **glue**: Test files for glue components.
     - **glue-access-token.cy.ts**: Test for access tokens with API response validation vs schema.
@@ -215,6 +227,12 @@ Contains support files for Cypress tests.
       - **storefront-search-page.ts**: Storefront search page object.
       - **storefront-search-results-page.ts**: Storefront search results page object.
       - **storefront-search-suggestions-flyout.ts**: Storefront search suggestions flyout page object.
-- **scenarios**: Scenario files for glue components. Alternative for Cypress commands.
+- **scenarios**: Scenario files for various components.
+  - **backoffice**: Back office scenarios.
+    - **oms-transition-scenarios.ts**: OMS transition scenarios.
   - **glue**: Glue scenarios.
-    - **checkout.ts**: Checkout scenario.
+    - **glue-addresses-scenarios.ts**: Glue addresses scenarios.
+    - **glue-carts-scenarios.ts**: Glue carts scenarios.
+    - **glue-checkout-scenarios.ts**: Glue checkout scenarios.
+  - **storefront**: Storefront scenarios.
+    - **storefront-cart-scenarios.ts**: Storefront cart scenarios.
