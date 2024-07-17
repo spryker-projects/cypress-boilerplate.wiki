@@ -28,43 +28,45 @@ Cypress.Commands.add(
     paymentMethod: string,
     offer: string,
     merchant: string
-  ) => {
+  ): Cypress.Chainable<string> => {
     let token: string
     let cartId: string
 
-    return tokenEndpoint
-      .getCustomerAccessToken(email, password)
-      .then((response) => {
-        token = response.body.data.attributes.accessToken
-        return token
-      })
-      .then((token) => {
-        return cartEndpoint.createGrossCart(token).then((response) => {
-          cartId = response.body.data.id
-          return { token, cartId }
+    return cy.wrap(null).then(() => {
+      return tokenEndpoint
+        .getCustomerAccessToken(email, password)
+        .then((response) => {
+          token = response.body.data.attributes.accessToken
+          return token
         })
-      })
-      .then(({ token, cartId }) => {
-        return itemsEndpoint
-          .addOfferToCart(token, cartId, sku, 1, offer, merchant)
-          .then(() => {
+        .then((token) => {
+          return cartEndpoint.createGrossCart(token).then((response) => {
+            cartId = response.body.data.id
             return { token, cartId }
           })
-      })
-      .then(({ token, cartId }) => {
-        return checkoutEndpoint
-          .placeOrder(
-            token,
-            cartId,
-            email,
-            shipment,
-            paymentProvider,
-            paymentMethod
-          )
-          .then((response) => {
-            return response.body.data.attributes.orderReference
-          })
-      })
+        })
+        .then(({ token, cartId }) => {
+          return itemsEndpoint
+            .addOfferToCart(token, cartId, sku, 1, offer, merchant)
+            .then(() => {
+              return { token, cartId }
+            })
+        })
+        .then(({ token, cartId }) => {
+          return checkoutEndpoint
+            .placeOrder(
+              token,
+              cartId,
+              email,
+              shipment,
+              paymentProvider,
+              paymentMethod
+            )
+            .then((response) => {
+              return response.body.data.attributes.orderReference
+            })
+        })
+    })
   }
 )
 ```
@@ -72,7 +74,7 @@ For more details, refer to the [Cypress Commands documentation](https://docs.cyp
 
 ## What are Scenarios?
 
-Scenarios in Cypress refer to the structured and organized representation of end-to-end test cases. They simulate real user interactions and workflows, creating comprehensive and maintainable test suites that reflect real-world usage of the application.
+Scenarios in Cypress refer to the structured and organized representation of repeatable user flows (registration, checkout). They simulate real user interactions and workflows, creating comprehensive and maintainable test suites that reflect real-world usage of the application.
 
 ### Key Features of Scenarios
 
@@ -82,7 +84,7 @@ Scenarios in Cypress refer to the structured and organized representation of end
 
 Example:
 ```typescript
-checkout = (
+placeOrder = (
     email: string,
     password: string,
     sku: string,
@@ -91,43 +93,45 @@ checkout = (
     paymentMethod: string,
     offer: string,
     merchant: string
-  ): Cypress.Chainable => {
+  ): Cypress.Chainable<string> => {
     let token: string
     let cartId: string
 
-    return tokenEndpoint
-      .getCustomerAccessToken(email, password)
-      .then((response) => {
-        token = response.body.data.attributes.accessToken
-        return token
-      })
-      .then((token) => {
-        return cartEndpoint.createGrossCart(token).then((response) => {
-          cartId = response.body.data.id
-          return { token, cartId }
+    return cy.wrap(null).then(() => {
+      return tokenEndpoint
+        .getCustomerAccessToken(email, password)
+        .then((response) => {
+          token = response.body.data.attributes.accessToken
+          return token
         })
-      })
-      .then(({ token, cartId }) => {
-        return itemsEndpoint
-          .addOfferToCart(token, cartId, sku, 1, offer, merchant)
-          .then(() => {
+        .then((token) => {
+          return cartEndpoint.createGrossCart(token).then((response) => {
+            cartId = response.body.data.id
             return { token, cartId }
           })
-      })
-      .then(({ token, cartId }) => {
-        return checkoutEndpoint
-          .placeOrder(
-            token,
-            cartId,
-            email,
-            shipment,
-            paymentProvider,
-            paymentMethod
-          )
-          .then((response) => {
-            return response.body.data.attributes.orderReference
-          })
-      })
+        })
+        .then(({ token, cartId }) => {
+          return itemsEndpoint
+            .addOfferToCart(token, cartId, sku, 1, offer, merchant)
+            .then(() => {
+              return { token, cartId }
+            })
+        })
+        .then(({ token, cartId }) => {
+          return checkoutEndpoint
+            .placeOrder(
+              token,
+              cartId,
+              email,
+              shipment,
+              paymentProvider,
+              paymentMethod
+            )
+            .then((response) => {
+              return response.body.data.attributes.orderReference
+            })
+        })
+    })
   }
 ```
 
@@ -142,7 +146,7 @@ In `cypress/e2e/backoffice/backoffice-process-order.cy.ts`:
 context('Order management', () => {
   before(function () {
     // reset customer addresses
-    cy.checkAndDeleteAllCustomerAddresses(
+    cy.deleteAllCustomerAddresses(
       customerCredentials.email,
       customerCredentials.password,
       customerCredentials.reference
@@ -161,27 +165,32 @@ context('Order management', () => {
       orderReference = response
     })
   })
+}
 ```
 
 ### Scenarios Example
 
-In `cypress/e2e/backoffice/backoffice-order-handling.cy.ts`:
+In `cypress/e2e/backoffice/backoffice-process-order-scenario.cy.ts`:
 ```typescript
-import { CheckoutScenario } from 'cypress/support/scenarios/glue/checkout'
+import { GlueCheckoutScenarios } from 'cypress/support/scenarios/glue/glue-checkout-scenarios'
+import { OmsTransitionScenarios } from '../../support/scenarios/backoffice/oms-transition-scenarios'
+import { GlueAddressesScenarios } from '../../support/scenarios/glue/glue-addresses-scenarios'
 
-const checkoutScenario = new CheckoutScenario()
+const glueCheckoutScenarios = new GlueCheckoutScenarios()
+const glueAddressesScenarios = new GlueAddressesScenarios()
+const omsTransitionScenarios = new OmsTransitionScenarios()
 
 context('Order management', () => {
   before(function () {
     // reset customer addresses
-    cy.checkAndDeleteAllCustomerAddresses(
+    glueAddressesScenarios.deleteAllCustomerAddresses(
       customerCredentials.email,
       customerCredentials.password,
       customerCredentials.reference
     )
     // placing an order for processing
-    checkoutScenario
-      .checkout(
+    glueCheckoutScenarios
+      .placeOrder(
         customerCredentials.email,
         customerCredentials.password,
         productData.availableOffer.concreteSku,
@@ -195,6 +204,7 @@ context('Order management', () => {
         orderReference = response
       })
   })
+}
 ```
 
 ## Pros and Cons of Cypress Commands vs. Scenarios
