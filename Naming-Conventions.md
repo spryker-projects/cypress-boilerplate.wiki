@@ -26,6 +26,7 @@ This page outlines the naming conventions used in the Cypress-Boilerplate projec
   - `.prettierignore`
   - `.prettierrc.json`
   - `cypress.config.ts`
+  - `Dockerfile`
   - `tsconfig.json`
 
 ### Cypress Tests
@@ -41,7 +42,7 @@ This page outlines the naming conventions used in the Cypress-Boilerplate projec
 - **Support Files:**
   - Located in `cypress/support/`
   - Subfolders organized by functionality (e.g., `api-helper`, `cy-commands`)
-  - Naming convention for files: `[feature]-[description].ts` (e.g., `oms-transition-commands.ts`, `carts-commands.ts`)
+  - Naming convention for files: `[feature]-[description].ts` (e.g., `oms-transition-commands.ts`, `carts-commands.ts`, `glue-carts-scenarios.ts`)
 
 ### Page Objects
 
