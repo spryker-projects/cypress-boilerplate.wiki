@@ -6,11 +6,12 @@ To ensure that your Cypress tests are robust, maintainable, and efficient, follo
 
 1. **Avoid chaining multiple commands in one line**: It makes debugging difficult.
 2. **Use Cypress commands like `cy.get()`, `cy.contains()` effectively**: They provide built-in retries.
-3. **Use custom commands**: For repeated sequences of commands, create custom commands.
-4. **Leverage fixtures and data files**: Use `cypress/fixtures` for storing test data.
-5. **Avoid using `const`, `let`, or `var` with Cypress commands**: Cypress commands are asynchronous. Use aliases or closures instead.
-6. **Test only what you control**: Avoid testing third-party services or websites.
-7. **Environment Configuration**: Use environment-specific configuration files to manage different environments efficiently.
+3. **Use custom scenarios**: For repeated user flows (registration, checkout), create custom scenarios.
+4. **Use custom commands**: For repeated sequences of commands and abstract actions (`closeAllFlashMessages`, `runConcoleCommand`), create custom commands.
+5. **Leverage fixtures and data files**: Use `cypress/fixtures` for storing test data.
+6. **Avoid using `const`, `let`, or `var` with Cypress commands**: Cypress commands are asynchronous. Use aliases or closures instead.
+7. **Test only what you control**: Avoid testing third-party services or websites.
+8. **Environment Configuration**: Use environment-specific configuration files to manage different environments efficiently.
 
 ### Organizing Tests
 
