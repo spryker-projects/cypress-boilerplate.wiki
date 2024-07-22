@@ -33,6 +33,10 @@ How to set up and configure the `cypress-mochawesome-reporter` for generating HT
 ### [Cypress Commands vs Scenarios](Cypress-Commands-vs-Scenarios)
 A comparison between using Cypress commands and writing test scenarios, with examples and best practices.
 
+### [Integrating-Cypress‐Boilerplate-with-Docker-SDK](Integrating-Cypress‐Boilerplate-with-Docker-SDK)
+Step-by-step instructions on how to integrate Cypress-Boilerplate into your project using Docker/SDK.
+
+
 ## Getting Help
 
 If you encounter any issues or have questions, please refer to the [Getting Started](Getting-Started) section.
