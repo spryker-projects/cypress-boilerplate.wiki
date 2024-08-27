@@ -1,4 +1,3 @@
-
 Welcome to the Cypress Boilerplate wiki! This documentation provides a comprehensive guide to setting up and using the Cypress framework for end-to-end testing in your projects.
 
 This wiki is structured to guide you through various aspects of the Cypress-Boilerplate project, from setting up the environment to writing and running tests. Below is a brief overview of each section:
@@ -21,6 +20,9 @@ An overview of the plugins and libraries used in the project, along with their p
 ### [Best Practices](Best-Practices)
 Recommended practices for writing effective and maintainable Cypress tests.
 
+### [What to Cover with E2E Cypress Tests](What-to-Cover-with-E2E-Cypress-Tests)
+Guidance on identifying the most important aspects of your application to cover with end-to-end tests, and what to avoid.
+
 ### [Integrating Cypress Tests into CI](Integrating-Cypress-Tests-into-CI)
 Instructions on how to integrate Cypress tests into a Continuous Integration (CI) pipeline.
 
@@ -33,9 +35,8 @@ How to set up and configure the `cypress-mochawesome-reporter` for generating HT
 ### [Cypress Commands vs Scenarios](Cypress-Commands-vs-Scenarios)
 A comparison between using Cypress commands and writing test scenarios, with examples and best practices.
 
-### [Integrating-Cypress‐Boilerplate-with-Docker-SDK](Integrating-Cypress‐Boilerplate-with-Docker-SDK)
+### [Integrating Cypress‐Boilerplate with Docker SDK](Integrating-Cypress‐Boilerplate-with-Docker-SDK)
 Step-by-step instructions on how to integrate Cypress-Boilerplate into your project using Docker/SDK.
-
 
 ## Getting Help
 
