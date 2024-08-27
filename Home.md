@@ -20,7 +20,7 @@ An overview of the plugins and libraries used in the project, along with their p
 ### [Best Practices](Best-Practices)
 Recommended practices for writing effective and maintainable Cypress tests.
 
-### [What to Cover with E2E Cypress Tests](What-to-Cover-with-E2E-Cypress-Tests)
+### [Identifying What to Test](Identifying-What-to-Test)
 Guidance on identifying the most important aspects of your application to cover with end-to-end tests, and what to avoid.
 
 ### [Integrating Cypress Tests into CI](Integrating-Cypress-Tests-into-CI)
