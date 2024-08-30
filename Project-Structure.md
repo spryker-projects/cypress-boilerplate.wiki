@@ -1,6 +1,7 @@
 ```
 cypress-boilerplate/
 ├── .envs
+│   ├── .env.ci
 │   ├── .env.local
 │   ├── .env.production
 │   ├── .env.staging
@@ -11,21 +12,33 @@ cypress-boilerplate/
 │       ├── ci.yml
 │       └── regression.yml
 ├── cypress
+│   ├── data
+│   │   ├── reports
+│   │   │   └── index.html
+│   │   └── screenshots
 │   ├── e2e
 │   │   ├── backoffice
-│   │   │   ├── backoffice-process-order-scenario.cy.ts
-│   │   │   └── backoffice-process-order.cy.ts
+│   │   │   └── orders
+│   │   │       ├── backoffice-process-order-scenario.cy.ts
+│   │   │       └── backoffice-process-order.cy.ts
 │   │   ├── glue
-│   │   │   ├── glue-access-token.cy.ts
-│   │   │   └── glue-checkout.cy.ts
+│   │   │   ├── access-tokens
+│   │   │   │   └── glue-access-token.cy.ts
+│   │   │   └── checkout
+│   │   │       └── glue-checkout.cy.ts
 │   │   ├── merchant-portal
-│   │   │   └── merchant-portal-process-merchant-order.cy.ts
+│   │   │   └── orders
+│   │   │       └── merchant-portal-process-merchant-order.cy.ts
 │   │   └── storefront
-│   │       └── storefront-checkout.cy.ts
+│   │       ├── checkout
+│   │       │   └── storefront-checkout.cy.ts
+│   │       └── quick-order
+│   │           └── storefront-quick-order.cy.ts
 │   ├── fixtures
 │   │   ├── checkout-data.json
 │   │   ├── customer-data.json
 │   │   ├── product-data.json
+│   │   ├── quick-order-data.json
 │   │   └── user-data.json
 │   └── support
 │       ├── api-helper
@@ -83,6 +96,8 @@ cypress-boilerplate/
 │       │       │   └── storefront-login-page.ts
 │       │       ├── product
 │       │       │   └── storefront-product-details-page.ts
+│       │       ├── quick-order
+│       │       │   └── storefront-quick-order-page.ts
 │       │       └── search
 │       │           ├── storefront-search-page.ts
 │       │           ├── storefront-search-results-page.ts
@@ -95,7 +110,8 @@ cypress-boilerplate/
 │           │   ├── glue-carts-scenarios.ts
 │           │   └── glue-checkout-scenarios.ts
 │           └── storefront
-│               └── storefront-cart-scenarios.ts
+│               ├── storefront-cart-scenarios.ts
+│               └── storefront-quick-order-scenarios.ts
 ├── .env.dist
 ├── .eslintignore
 ├── .eslintrc
@@ -104,10 +120,10 @@ cypress-boilerplate/
 ├── .prettierrc.json
 ├── composer.json
 ├── cypress.config.ts
-├── package-lock.json
-├── package.json
 ├── Dockerfile
 ├── LICENSE
+├── package-lock.json
+├── package.json
 ├── README.md
 └── tsconfig.json
 ```
@@ -133,6 +149,7 @@ Contains the main configuration files and project information.
 
 ### .envs Directory
 Contains environment variables for different environments.
+- **.env.ci**: CI environment variables.
 - **.env.local**: Local environment variables.
 - **.env.production**: Production environment variables.
 - **.env.staging**: Staging environment variables.
