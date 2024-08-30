@@ -2,12 +2,27 @@
 
 This guide will help you get started with Cypress-Boilerplate by walking you through the process of cloning the repository, installing dependencies, and running tests against the Spryker Marketplace B2B demo shop. After confirming the functionality of the tests, you can then integrate Cypress-Boilerplate into your custom project.
 
+❗ If you are new in Cypress
+* Start with [Introduction to Cypress](https://docs.cypress.io/guides/core-concepts/introduction-to-cypress) and go through **core concepts** section
+* Understand [testing types](https://docs.cypress.io/guides/core-concepts/testing-types)
+* Get yourself familiar with [Best Practices](https://docs.cypress.io/guides/references/best-practices) of using Cypress
+
 ## Prerequisites
 
 Before you begin, ensure you have the following installed on your machine:
 - [Node.js](https://nodejs.org/) ([version 18 or higher](https://docs.cypress.io/guides/getting-started/installing-cypress#Nodejs))
 - [npm](https://www.npmjs.com/)
 - [Git](https://git-scm.com/)
+
+<details>
+
+<summary>ℹ️ Tips</summary>
+
+### Node installation
+
+You can install Node.js using [NVM (Node Version Manager)](https://github.com/nvm-sh/nvm) if you need different versions of Node.js for different projects.
+
+</details>
 
 ## Step 1: Fork and Clone Cypress-Boilerplate Repository
 
