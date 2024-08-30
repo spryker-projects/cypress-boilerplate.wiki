@@ -5,7 +5,7 @@ This guide will help you get started with Cypress-Boilerplate by walking you thr
 ❗ If you are new in Cypress
 * Start with [Introduction to Cypress](https://docs.cypress.io/guides/core-concepts/introduction-to-cypress) and go through **core concepts** section
 * Understand [testing types](https://docs.cypress.io/guides/core-concepts/testing-types)
-* Get yourself familiar with [Best Practices](https://docs.cypress.io/guides/references/best-practices) of using Cypress
+* Get yourself familiar with [Best Practices](https://docs.cypress.io/guides/references/best-practices) of working with Cypress
 
 ## Prerequisites
 
