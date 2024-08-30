@@ -2,10 +2,12 @@
 
 This guide will help you get started with Cypress-Boilerplate by walking you through the process of cloning the repository, installing dependencies, and running tests against the Spryker Marketplace B2B demo shop. After confirming the functionality of the tests, you can then integrate Cypress-Boilerplate into your custom project.
 
-❗ If you are new in Cypress
-* Start with [Introduction to Cypress](https://docs.cypress.io/guides/core-concepts/introduction-to-cypress) and go through **core concepts** section
-* Understand [testing types](https://docs.cypress.io/guides/core-concepts/testing-types)
-* Get yourself familiar with [Best Practices](https://docs.cypress.io/guides/references/best-practices) of working with Cypress
+❗ **If you are new to Cypress:**
+
+* Start with [Introduction to Cypress](https://docs.cypress.io/guides/core-concepts/introduction-to-cypress) and go through the **Core Concepts** section.
+* Understand [Testing Types](https://docs.cypress.io/guides/core-concepts/testing-types).
+* Get familiar with [Best Practices](https://docs.cypress.io/guides/references/best-practices) for working with Cypress.
+* Explore learning resources at [Cypress Learning Center](https://learn.cypress.io/).
 
 ## Prerequisites
 
