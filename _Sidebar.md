@@ -1,4 +1,5 @@
 #### [Home](Home)
+#### [What is E2E Testing?](What-is-E2E-Testing%3F)
 #### [Project Structure](Project-Structure)
 #### [Getting Started](Getting-Started)
 #### [Naming Conventions](Naming-Conventions)
@@ -9,5 +10,5 @@
 #### [ESLint and Prettier](ESLint-and-Prettier)
 #### [HTML Reporter](Reporter)
 #### [Cypress Commands vs Scenarios](Cypress-Commands-vs-Scenarios)
-#### [Integrating Cypress‐Boilerplate with Docker SDK](Integrating-Cypress‐Boilerplate-with-Docker-SDK)
+#### [Integrating Cypress‐Boilerplate into Spryker Docker/SDK](Integrating-Cypress‐Boilerplate-into-Spryker-Docker-SDK)
 #### [Identifying What to Test](Identifying-What-to-Test)
