@@ -38,7 +38,7 @@ A comparison between using Cypress commands and writing test scenarios, with exa
 ### [Integrating Cypress Tests into CI](Integrating-Cypress-Tests-into-CI)
 Instructions on how to integrate Cypress tests into a Continuous Integration (CI) pipeline.
 
-### [Integrating Cypress‐Boilerplate with Docker SDK](Integrating-Cypress‐Boilerplate-with-Docker-SDK)
+### [Integrating Cypress‐Boilerplate into Spryker Docker/SDK](Integrating-Cypress‐Boilerplate-into-Spryker-Docker-SDK)
 Step-by-step instructions on how to integrate Cypress-Boilerplate into your project using Docker/SDK.
 
 
