@@ -72,17 +72,17 @@ Clicking on `findinput[id=loginForm_password]` will open the screenshot of the s
 
 Using the test execution logs in UI execution mode it is possible to check whcih command returned what even without the need to pause at breakpoints. After the text execution finished, you can open Developer Tools -> Console and click on any event in the execution log on the left side of the screen. 
 
-###If the command is a `get` or `find` the Console will show:
+### If the command is a `get` or `find` the Console will show:
 * **Selector** - the selector that was used for this command
 * **Applied to** - the HTML element to which the selector was applied (e.g. a table)
 * **Yielded** - the HTML element that was found by Cypress using that selector (e.g. a table cell)
 
-###If the command is an action:
+### If the command is an action:
 * **Command** - what command was executed (e.g. type, clear or submit)
 * **Applied to** - which HTML element was affected
 * **Keyboard/Mouse events** - if the command was to type or click
 
-###If the command is an API request:
+### If the command is an API request:
 * **Yielded** - all the information about the request and response
 
 It provides request and response headers, URL, body, parameter values and anything else you may need to know about the request, for example:
