@@ -66,24 +66,24 @@ E.g. if the logs show the following tete on the left:
    - clear
    - type change123
 ```
-Clicking on `findinput[id=loginForm_password]` will open the screenshot of the system state when this command was called and will highlight the field Cypress identified by the given id. clicking on `- clear` will show the same identified field and will indicate that an action was executed agains this field with a red dot displayed. clicking on `type change123` will still highlight the same field and will allow you to choose from `before` and `after` options, the `before` option shows the state of the field before the test started to type in the field, the `after` option will show the state of the filled field. This way you can investigate if something went wrong with the process in detail.
+Clicking on `findinput[id=loginForm_password]` will open the screenshot of the system state when this command was called and will highlight the field Cypress identified by the given id. clicking on `- clear` will show the same identified field and will indicate that an action was executed agains this field with a red dot displayed. clicking on `type change123` will still highlight the same field and will allow you to choose from **before** and **after** options, the **before** option shows the state of the field before the test started to type in the field, the **after** option will show the state of the filled field. This way you can investigate if something went wrong with the process in detail.
 
 ## Checking command yields and API requests/responses
 
 Using the test execution logs in UI execution mode it is possible to check whcih command returned what even without the need to pause at breakpoints. After the text execution finished, you can open Developer Tools -> Console and click on any event in the execution log on the left side of the screen. 
 
-If the command is a `get` or `find` the Console will show:
-* Selector - the selector that was used for this command
-* Applied to - the HTML element to which the selector was applied (e.g. a table)
-* Yielded - the HTML element that was found by Cypress using that selector (e.g. a table cell)
+###If the command is a `get` or `find` the Console will show:
+* **Selector** - the selector that was used for this command
+* **Applied to** - the HTML element to which the selector was applied (e.g. a table)
+* **Yielded** - the HTML element that was found by Cypress using that selector (e.g. a table cell)
 
-If the command is an action:
-* Command - what command was executed (e.g. type, clear or submit)
-* Applied to - which HTML element was affected
-* Keyboard/Mouse events - if the command was to type or click
+###If the command is an action:
+* **Command** - what command was executed (e.g. type, clear or submit)
+* **Applied to** - which HTML element was affected
+* **Keyboard/Mouse events** - if the command was to type or click
 
-If the command is an API request:
-* Yielded - all the information about the request and response
+###If the command is an API request:
+* **Yielded** - all the information about the request and response
 
 It provides request and response headers, URL, body, parameter values and anything else you may need to know about the request, for example:
 
