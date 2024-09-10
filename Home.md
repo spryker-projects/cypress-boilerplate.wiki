@@ -35,6 +35,9 @@ How to set up and configure the `cypress-mochawesome-reporter` for generating HT
 ### [Cypress Commands vs Scenarios](Cypress-Commands-vs-Scenarios)
 A comparison between using Cypress commands and writing test scenarios, with examples and best practices.
 
+### [Debugging Cypress Tests](Debugging-Cypress-Tests)
+How to debug, pause and step through test execution, how to see the inputs and outputs of the test steps in detail.
+
 ### [Integrating Cypress Tests into CI](Integrating-Cypress-Tests-into-CI)
 Instructions on how to integrate Cypress tests into a Continuous Integration (CI) pipeline.
 
