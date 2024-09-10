@@ -10,6 +10,7 @@
 #### [ESLint and Prettier](ESLint-and-Prettier)
 #### [HTML Reporter](Reporter)
 #### [Cypress Commands vs Scenarios](Cypress-Commands-vs-Scenarios)
+#### [How to validate API response vs schema](How-to-validate-API-response-vs-schema)
 #### [Debugging cypress Tests](Debugging-Cypress-Tests)
 #### [Integrating Cypress Tests into CI](Integrating-Cypress-Tests-into-CI)
 #### [Integrating Cypress‐Boilerplate into Spryker Docker/SDK](Integrating-Cypress‐Boilerplate-into-Spryker-Docker-SDK)
