@@ -35,6 +35,9 @@ How to set up and configure the `cypress-mochawesome-reporter` for generating HT
 ### [Cypress Commands vs Scenarios](Cypress-Commands-vs-Scenarios)
 A comparison between using Cypress commands and writing test scenarios, with examples and best practices.
 
+### [How to validate API response vs schema](How-to-validate-API-response-vs-schema)
+Instructions on How to add the schemas validation to tests
+
 ### [Debugging Cypress Tests](Debugging-Cypress-Tests)
 How to debug, pause and step through test execution, how to see the inputs and outputs of the test steps in detail.
 
