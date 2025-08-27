@@ -20,6 +20,9 @@ Recommended practices for writing effective and maintainable Cypress tests.
 ### [Naming Conventions](Naming-Conventions)
 Guidelines for naming files, folders, and other project elements to maintain consistency and clarity.
 
+### [Test Writing Conventions](Test-Writing-Conventions)
+Guidelines for DOs and DON'Ts for writing a test.
+
 ### [Configuration & Environment Variables](Configuration-&-Environment-Variables)
 Detailed explanation of how to configure the Cypress environment and manage environment variables.
 
