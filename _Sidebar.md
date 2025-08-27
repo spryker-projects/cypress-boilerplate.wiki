@@ -5,6 +5,7 @@
 #### [Getting Started](Getting-Started)
 #### [Best Practices](Best-Practices)
 #### [Naming Conventions](Naming-Conventions)
+#### [Test Writing Conventions](Test-Writing-Conventions)
 #### [Configuration & Environment Variables](Configuration-&-Environment-Variables)
 #### [Plugins and Libraries](Plugins-and-Libraries)
 #### [ESLint and Prettier](ESLint-and-Prettier)
