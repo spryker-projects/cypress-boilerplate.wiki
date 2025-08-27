@@ -127,6 +127,17 @@ cypress-boilerplate/
 ├── README.md
 └── tsconfig.json
 ```
+## Terminology
+| Term     | Representation in code | Responsibility |
+|----------|----------|----------|
+| page or page object  | TS files in `cypress/support/page-objects` directory | Each page object file stores element locators that exist on a specific web page and interactions and actions that can be performed against that web page.|
+| glue endpoints | TS files in `cypress/support/glue-endpoints` directory | This is equivalent of page objects for the API endpoints. Each file stores pre-defined calls to a single API endpoint with the required request body, headers, test data references, etc.|
+| fixture  | JSON files in `cypress/fixtures` directory  | Static pre-defined test data, e.g. SKUs, customer address, etc. They help ensure consistent test behavior by providing predefined data sets and the ease of maintenance: when the test data needs to be changed it needs to be changed only in one place even if it is used in multiple tests.|
+| command  | TS files in `cypress/support/cy-commands` directory  | Commands encapsulate repetitive functional tasks across test suites in the form of pre-defined Cypress commands that cannot be limited to a page object or that are not referencing page objects at all (e.g. Update a DB record or run a  command line command).|
+| scenario  | TS files in `cypress/support/scenarios` directory  | Scenarios provide a way to aggregate page objects, preventing test duplication by organizing common actions in one place. They help in simplifying complex test flows and improving test maintainability.|
+| test suite  | CY.TS files in `cypress/e2e` directory  | These are the primary files where one or many test cases are written, they serve as the entry point for defining test cases.|
+| test case  | `it` sections inside CY.TS files in `cypress/e2e` directory  | These are the test instructions inside a test suite that are testing a specific piece of business logic. A test suite usually has multiple test cases.|
+
 
 ## Directory and File Descriptions
 
