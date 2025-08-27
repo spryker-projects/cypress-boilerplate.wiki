@@ -3,7 +3,7 @@
    * `id`
    * `name`
    * `data-qa`
-* Repetitive steps and actions within one application page MUST be created as methods inside the relevant page object
+* All locators that belong to one application page and methods that use them MUST be created inside the relevant page object
 * Each application page MUST exist as a separate page object in `cypress/support/page-objects`
 * Test data MUST be specified in `cypress/fixtures`
 * Test assertions MUST be kept short, and concise, and verifying a single specific business case.
@@ -15,8 +15,8 @@
 - Hardcoded wait times MUST NOT be used in tests to improve reliability and reduce flakiness.
 
 ## SHOULD
-- Tests SHOULD be organized into logical suites based on feature areas or user workflows.
-- Test data SHOULD be reset or cleaned up after each test suite to maintain test independence.
+- Tests SHOULD be organised into logical suites based on feature areas or user workflows.
+- Test data SHOULD be reset or cleaned up before each test suite to maintain test independence.
 - Complex reusable actions that use more than one application page SHOULD be created as Scenarios in `cypress/support/scenarios`
 
 
